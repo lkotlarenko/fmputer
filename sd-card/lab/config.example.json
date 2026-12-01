@@ -1,0 +1,31 @@
+{
+  "_comment": "Copy to /lab/config.json. BLE addresses are filled in by the pairing screen (Switchboard 'P' or TiltFX scan).",
+  "devices": {
+    "A": {
+      "profile": "fm1-stock-v16",
+      "ble": "",
+      "trs": "A"
+    },
+    "B": {
+      "profile": "fm1-stock-v16",
+      "ble": "",
+      "trs": "B"
+    }
+  },
+  "routing": {
+    "clock": "trs",
+    "notes": "trs",
+    "cc": "trs",
+    "sysex": "ble",
+    "input": "ble"
+  },
+  "clock": {
+    "bpm": 120,
+    "swing": 0,
+    "sendStartOnLoad": false
+  },
+  "ui": {
+    "brightness": 160,
+    "fps": 30
+  }
+}

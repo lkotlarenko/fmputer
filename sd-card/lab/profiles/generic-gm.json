@@ -1,0 +1,42 @@
+{
+  "id": "generic-gm",
+  "device": "Any General MIDI receiver",
+  "_source": "General MIDI Level 1 / common CC usage",
+  "partChannels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "drumChannel": 10,
+  "partCC": {
+    "mod": 1,
+    "volume": 7,
+    "pan": 10,
+    "expression": 11,
+    "sustain": 64,
+    "resonance": 71,
+    "release": 72,
+    "attack": 73,
+    "cutoff": 74,
+    "reverbSend": 91,
+    "chorusSend": 93,
+    "allSoundOff": 120,
+    "resetControllers": 121,
+    "allNotesOff": 123
+  },
+  "fxCC": [],
+  "clockIn": true
+}

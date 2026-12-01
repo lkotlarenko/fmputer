@@ -1,0 +1,117 @@
+{
+  "id": "fm1-open-v14",
+  "device": "M-VAVE FM-1",
+  "firmware": "FM1 Open V14 (m-vave/fm1_open)",
+  "_source": "midi.guide FM1 Community map (Oct 2026). Community-documented: verify on your unit.",
+  "tracks": [
+    {
+      "track": 1,
+      "channel": 1
+    },
+    {
+      "track": 2,
+      "channel": 2
+    },
+    {
+      "track": 3,
+      "channel": 3
+    },
+    {
+      "track": 4,
+      "channel": 4
+    },
+    {
+      "track": 5,
+      "channel": 5
+    },
+    {
+      "track": 6,
+      "channel": 6
+    },
+    {
+      "track": 7,
+      "channel": 7
+    },
+    {
+      "track": 8,
+      "channel": 10,
+      "role": "drums"
+    }
+  ],
+  "drumMap": {
+    "kick": 36,
+    "snare": 38
+  },
+  "clockIn": null,
+  "transmitsClock": false,
+  "transports": {
+    "trs": {
+      "direction": "in",
+      "type": "A"
+    },
+    "usb": {
+      "direction": "inout"
+    },
+    "ble": {
+      "direction": "inout"
+    }
+  },
+  "trackCC": {
+    "volume": 7,
+    "pan": 10,
+    "expression": 11,
+    "reverbSend": 91,
+    "allSoundOff": 120,
+    "resetControllers": 121,
+    "allNotesOff": 123
+  },
+  "engineCC": {
+    "fm": {
+      "Vibrato": 1,
+      "Breath": 2,
+      "Foot": 4,
+      "Sustain": 64
+    },
+    "303": {
+      "Env Mod": 1,
+      "Slide": 5,
+      "Resonance": 71,
+      "Cutoff": 74,
+      "Decay": 75,
+      "Sustain": 64
+    },
+    "psg": {
+      "LFO Depth": 1,
+      "Release": 72,
+      "Noise": 74,
+      "Sustain": 64
+    },
+    "pluck": {
+      "LFO Depth": 1,
+      "Release": 72,
+      "Brightness": 74,
+      "Decay": 75,
+      "Sustain": 64
+    },
+    "808": {
+      "LFO Depth": 1
+    },
+    "sampler": {
+      "LFO Depth": 1
+    }
+  },
+  "aliases": {
+    "Cutoff": {
+      "engine": "303",
+      "cc": 74
+    },
+    "Rev Mix": {
+      "track": true,
+      "cc": 91
+    }
+  },
+  "fxCC": [],
+  "verified": {
+    "date": null
+  }
+}

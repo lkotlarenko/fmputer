@@ -1,0 +1,17 @@
+# PlatformIO / build
+.pio/
+.pioenvs/
+.piolibdeps/
+build/
+
+# Editors / OS
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local secrets / machine config
+.env
+*.local.json

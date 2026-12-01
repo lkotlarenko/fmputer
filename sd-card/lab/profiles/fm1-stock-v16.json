@@ -1,0 +1,272 @@
+{
+  "id": "fm1-stock-v16",
+  "device": "M-VAVE FM-1",
+  "firmware": "stock V16 (2026-10-20)",
+  "_source": "docs/hardware-reference.md \u00a78-9. FX group boundaries are official; the order inside each group of four is inferred from the V15 sheet.",
+  "parts": 8,
+  "polyphony": 20,
+  "fxChannel": 16,
+  "partChannels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "noteInputOnEffectChannel": "key LEDs 0-26, not sound",
+  "clockIn": true,
+  "continueIsStart": true,
+  "songPositionPointer": false,
+  "transmitsClock": false,
+  "transmits": {
+    "notes": true,
+    "channel": 1,
+    "cc": false,
+    "pc": false,
+    "clock": false
+  },
+  "transports": {
+    "trs": {
+      "direction": "in",
+      "type": "A"
+    },
+    "usb": {
+      "direction": "inout"
+    },
+    "ble": {
+      "direction": "inout"
+    }
+  },
+  "programChange": {
+    "min": 0,
+    "max": 127,
+    "zeroBased": true
+  },
+  "pitchBend": {
+    "rangeSemis": {
+      "min": 1,
+      "max": 24,
+      "default": 12
+    },
+    "perPart": true
+  },
+  "partCC": {
+    "mod": 1,
+    "breath": 2,
+    "foot": 4,
+    "volume": 7,
+    "expression": 11,
+    "sustain": 64,
+    "expressionReset": 121,
+    "allNotesOff": 123
+  },
+  "fxCC": [
+    {
+      "cc": 70,
+      "v15cc": 0,
+      "group": "Filter",
+      "name": "Filter On",
+      "max": 1,
+      "switch": true
+    },
+    {
+      "cc": 71,
+      "v15cc": 1,
+      "group": "Filter",
+      "name": "Filter Type",
+      "max": 2,
+      "labels": [
+        "LPF",
+        "BPF",
+        "HPF"
+      ]
+    },
+    {
+      "cc": 72,
+      "v15cc": 2,
+      "group": "Filter",
+      "name": "Cutoff",
+      "max": 107
+    },
+    {
+      "cc": 73,
+      "v15cc": 3,
+      "group": "Filter",
+      "name": "Q",
+      "max": 10
+    },
+    {
+      "cc": 74,
+      "v15cc": 4,
+      "group": "Reverb",
+      "name": "Rev On",
+      "max": 1,
+      "switch": true
+    },
+    {
+      "cc": 75,
+      "v15cc": 5,
+      "group": "Reverb",
+      "name": "Rev Type",
+      "max": 2,
+      "labels": [
+        "Room",
+        "Hall",
+        "Plate"
+      ]
+    },
+    {
+      "cc": 76,
+      "v15cc": 6,
+      "group": "Reverb",
+      "name": "Rev Decay",
+      "max": 100
+    },
+    {
+      "cc": 77,
+      "v15cc": 7,
+      "group": "Reverb",
+      "name": "Rev Mix",
+      "max": 100
+    },
+    {
+      "cc": 78,
+      "v15cc": 8,
+      "group": "Delay",
+      "name": "Dly On",
+      "max": 1,
+      "switch": true
+    },
+    {
+      "cc": 79,
+      "v15cc": 9,
+      "group": "Delay",
+      "name": "Dly Decay",
+      "max": 100
+    },
+    {
+      "cc": 80,
+      "v15cc": 10,
+      "group": "Delay",
+      "name": "Dly Rate",
+      "max": 100
+    },
+    {
+      "cc": 81,
+      "v15cc": 11,
+      "group": "Delay",
+      "name": "Dly Mix",
+      "max": 100
+    },
+    {
+      "cc": 82,
+      "v15cc": 12,
+      "group": "Distortion",
+      "name": "Dist On",
+      "max": 1,
+      "switch": true
+    },
+    {
+      "cc": 83,
+      "v15cc": 13,
+      "group": "Distortion",
+      "name": "Dist Gain",
+      "max": 100
+    },
+    {
+      "cc": 84,
+      "v15cc": 14,
+      "group": "Distortion",
+      "name": "Dist Tone",
+      "max": 100
+    },
+    {
+      "cc": 85,
+      "v15cc": 15,
+      "group": "Distortion",
+      "name": "Dist Level",
+      "max": 100
+    },
+    {
+      "cc": 86,
+      "v15cc": 16,
+      "group": "Chorus",
+      "name": "Cho On",
+      "max": 1,
+      "switch": true
+    },
+    {
+      "cc": 87,
+      "v15cc": 17,
+      "group": "Chorus",
+      "name": "Cho Freq",
+      "max": 100
+    },
+    {
+      "cc": 88,
+      "v15cc": 18,
+      "group": "Chorus",
+      "name": "Cho Depth",
+      "max": 100
+    },
+    {
+      "cc": 89,
+      "v15cc": 19,
+      "group": "Chorus",
+      "name": "Cho Mix",
+      "max": 100
+    },
+    {
+      "cc": 90,
+      "v15cc": 20,
+      "group": "Phaser",
+      "name": "Pha On",
+      "max": 1,
+      "switch": true
+    },
+    {
+      "cc": 91,
+      "v15cc": 21,
+      "group": "Phaser",
+      "name": "Pha Freq",
+      "max": 100
+    },
+    {
+      "cc": 92,
+      "v15cc": 22,
+      "group": "Phaser",
+      "name": "Pha Depth",
+      "max": 100
+    },
+    {
+      "cc": 93,
+      "v15cc": 23,
+      "group": "Phaser",
+      "name": "Pha Mix",
+      "max": 100
+    }
+  ],
+  "sysex": {
+    "paramChange": "F0 43 10 {hi} {lo} {val} F7",
+    "paramMax": 155,
+    "singleVoiceBytes": 163,
+    "bankBytes": 4104,
+    "bankImportNeedsDeviceConfirm": true,
+    "identityRequest": "F0 00 32 45 00 00 00 40 7F F7",
+    "maxTrsBytes": 60,
+    "trsPacingMs": 3,
+    "preferredTransport": [
+      "usb",
+      "ble"
+    ]
+  },
+  "verified": {
+    "fxGroupOrder": false,
+    "partChannelDefaults": false,
+    "bleSysex": false,
+    "date": null
+  }
+}
